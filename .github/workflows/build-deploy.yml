@@ -1,0 +1,27 @@
+name: Build and Deploy (Local VM Runner)
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up environment
+        run: echo "Set up tools, versions, and environment variables here"
+
+      - name: Build
+        run: |
+          echo "Run your build commands here"
+          # Example: npm install, npm run build
+
+      - name: Deploy
+        run: |
+          echo "Run your deployment commands here"
+          # Example: scp/rsync, systemctl reload, etc.
